@@ -1,0 +1,361 @@
+{
+  "version": 0.3,
+  "content": [
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/01-table.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/01-table.jpg",
+            "alt": "Журнальный стол WOODERA из массива горного карагача рядом с диваном",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Горный карагач для любимого уголка гостиной"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Утром на нём удобно оставить чашку, вечером — положить раскрытую книгу у кресла. Столешница вырезана из одного поперечного спила горного карагача. Тёплая сердцевина, светлая полоса по краю и тонкие чёрные ножки хорошо сочетаются с мягкой обивкой и светлым полом."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/02-top.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/02-top.jpg",
+            "alt": "Спил целиком сверху — естественный контур, светлая заболонь и тёмная линия",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Один спил — один рисунок"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Годичные кольца расходятся от сердцевины и повторяют изгибы ствола. У края коричневая древесина переходит в светлую заболонь. Через кольца проходит тёмная линия естественной трещины — по её изгибу этот столик легко узнать. Вы получите именно тот экземпляр, который видите на фотографиях."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/04-fissure.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/04-fissure.jpg",
+            "alt": "Характерный изгиб тёмной линии в древесине",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "От серебристого блика до медового оттенка"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Если смотреть на столешницу со стороны окна, боковой свет выделяет тонкие светлые кольца на серо-коричневом фоне. При тёплом освещении в сердцевине заметнее медовые тона. Особенно хорошо эта игра оттенков видна, если посмотреть вдоль поверхности."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/03-rings.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/03-rings.jpg",
+            "alt": "Рисунок годичных колец горного карагача при боковом свете",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 1250,
+            "height": 703,
+            "widthMobile": 1250,
+            "heightMobile": 703
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Двойная защита массива"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Масло проникает в древесину и подчёркивает глубину рисунка. Поверх него нанесён твёрдый карнаубский воск. Он образует защитный слой и придаёт поверхности мягкий сатиновый блеск."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/05-edge.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/05-edge.jpg",
+            "alt": "Светлая кромка и фактура торца спила толщиной 5 см",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Как столик встанет рядом с диваном"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Столешница занимает 61 × 56 см по крайним точкам. Толщина спила — 5 см, высота с ножками — 45 см. Эти размеры удобно примерить к любимому креслу или к высоте сиденья дивана. Вес стола в сборе — 11,5 кг."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/06-profile.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/06-profile.jpg",
+            "alt": "Вид сбоку — толщина столешницы и три металлические опоры",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Три ножки на резьбовых футорках"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Чёрные металлические ножки-шпильки крепятся к столешнице через монтажные пластины. Винты входят в резьбовые футорки, установленные в массиве. Для сборки в комплекте есть шестигранный ключ."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/07-mount.jpg",
+            "srcMobile": "https://woodera-studio.ru/rich-content/karagach-61x56/v2/07-mount.jpg",
+            "alt": "Монтажная пластина ножки и крепёж с нижней стороны столешницы",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 938,
+            "height": 1250,
+            "widthMobile": 938,
+            "heightMobile": 1250
+          }
+        }
+      ]
+    },
+    {
+      "widgetName": "raTextBlock",
+      "theme": "default",
+      "padding": "type2",
+      "gapSize": "m",
+      "title": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Декларация о соответствии"
+          }
+        ],
+        "size": "size4",
+        "align": "left",
+        "color": "color1"
+      },
+      "text": {
+        "items": [
+          {
+            "type": "text",
+            "content": "Мебель WOODERA этой серии декларирована по ТР ТС 025/2012 «О безопасности мебельной продукции». Регистрационный номер декларации — ЕАЭС N RU Д-RU.РА10.В.85446/26."
+          }
+        ],
+        "size": "size2",
+        "align": "left",
+        "color": "color1"
+      }
+    },
+    {
+      "widgetName": "raShowcase",
+      "type": "billboard",
+      "blocks": [
+        {
+          "imgLink": "",
+          "img": {
+            "src": "https://ir-20.ozone.ru/s3/multimedia-1-6/21830865378.jpg",
+            "srcMobile": "https://ir-20.ozone.ru/s3/multimedia-1-6/21830865378.jpg",
+            "alt": "Декларация о соответствии ЕАЭС N RU Д-RU.РА10.В.85446/26",
+            "position": "width_full",
+            "positionMobile": "width_full",
+            "width": 1548,
+            "height": 2189,
+            "widthMobile": 1548,
+            "heightMobile": 2189
+          }
+        }
+      ]
+    }
+  ]
+}
