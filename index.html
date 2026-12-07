@@ -12,25 +12,54 @@
   <meta property="og:url" content="https://woodera-studio.ru/">
   <link rel="canonical" href="https://woodera-studio.ru/">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/hero-woodera.css">
 </head>
 <body>
-  <header class="hero" id="top">
-    <nav class="nav wrap">
-      <a class="brand" href="#top" aria-label="WOODERA">
-        <img src="assets/WOODERA_01_classic_dark.svg" alt="WOODERA">
-      </a>
-      <a class="nav-link" href="#contacts">Связаться</a>
-    </nav>
-
-    <div class="hero-content wrap">
-      <p class="eyebrow">СТУДИЯ МЕБЕЛИ ИЗ ДЕРЕВА</p>
-      <h1>Природа, которой не нужно быть идеальной</h1>
-      <p class="lead">Авторские столы, винные полки и интерьерные изделия из натуральной древесины. Каждый предмет создаётся в одном характере — своём.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#catalog">Посмотреть направления</a>
-        <a class="btn btn-secondary" href="https://vk.com/wooderatver" target="_blank" rel="noopener">WOODERA во ВКонтакте</a>
+  <header class="studio-hero" id="top" aria-labelledby="hero-title">
+    <div class="studio-hero__desktop">
+      <picture>
+        <source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+        <img class="studio-hero__art" src="assets/hero-woodera.webp" width="1672" height="941" alt="Стол WOODERA из массива с живым краем и выжженным клеймом в светлой гостиной" fetchpriority="high">
+      </picture>
+      <nav class="studio-hero__hotspots" aria-label="Основное меню">
+        <a href="#catalog" style="--x:23.7%;--w:7.5%">Наши работы</a>
+        <a href="#contacts" style="--x:32.1%;--w:5.1%">На заказ</a>
+        <a href="#materials" style="--x:38.1%;--w:6.6%">Материалы</a>
+        <a href="#care" style="--x:45.4%;--w:3.8%">Уход</a>
+        <a href="#contacts" style="--x:49.5%;--w:6.9%">Дизайнерам</a>
+        <a href="#about" style="--x:57.4%;--w:3.9%">О нас</a>
+        <a href="#contacts" style="--x:61.9%;--w:6.2%">Где купить</a>
+      </nav>
+      <div class="studio-hero__buttons" aria-label="Действия">
+        <a href="#catalog" class="studio-hero__works">Наши работы</a>
+        <a href="#contacts" class="studio-hero__order">На заказ</a>
       </div>
     </div>
+    <div class="studio-hero__mobile-nav">
+      <a href="#top" aria-label="WOODERA, на главную"><img src="assets/WOODERA_01_classic_light.svg" width="154" height="37" alt="WOODERA"></a>
+      <details>
+        <summary>Меню</summary>
+        <nav aria-label="Основное меню">
+          <a href="#catalog">Наши работы</a>
+          <a href="#contacts">На заказ</a>
+          <a href="#materials">Материалы</a>
+          <a href="#care">Уход</a>
+          <a href="#contacts">Дизайнерам</a>
+          <a href="#about">О нас</a>
+          <a href="#contacts">Где купить</a>
+        </nav>
+      </details>
+    </div>
+    <div class="studio-hero__copy">
+      <p class="studio-hero__eyebrow">Авторские изделия из натурального дерева</p>
+      <h1 id="hero-title">Живые истории<br> в вашем интерьере</h1>
+      <p>Уникальные изделия из цельных слэбов и спилов. Натуральные материалы, современный подход и внимание к каждой детали.</p>
+      <div class="studio-hero__mobile-buttons"><a href="#catalog">Наши работы →</a><a href="#contacts">На заказ</a></div>
+    </div>
+    <picture class="studio-hero__mobile-photo">
+      <source media="(max-width: 899px)" srcset="assets/hero-woodera-mobile.webp">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="865" height="600" alt="Живой край стола WOODERA и выжженное клеймо на столешнице">
+    </picture>
   </header>
 
   <main>
@@ -58,13 +87,13 @@
       </div>
     </section>
 
-    <section class="section story">
+    <section class="section story" id="about">
       <div class="wrap story-grid">
         <div>
           <p class="eyebrow">О WOODERA</p>
           <h2>Дерево остаётся деревом</h2>
         </div>
-        <div class="story-copy">
+        <div class="story-copy" id="materials">
           <p>Мы не прячем естественные линии, трещины, перепады оттенков и живой край. Эти особенности делают каждый предмет неповторимым.</p>
           <p>Поверхность тщательно обрабатывается и защищается финишными составами, сохраняя тактильность и натуральный рисунок древесины.</p>
         </div>
