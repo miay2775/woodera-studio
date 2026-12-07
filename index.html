@@ -12,12 +12,41 @@
   <meta property="og:url" content="https://woodera-studio.ru/">
   <link rel="canonical" href="https://woodera-studio.ru/">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/hero-woodera.css?v=scaled3">
+  <link rel="stylesheet" href="assets/hero-woodera.css?v=mobile-final4">
 </head>
 <body>
   <header class="studio-hero" id="top" aria-labelledby="hero-title">
+    <div class="mobile-hero-bar">
+      <a href="#top" aria-label="WOODERA, на главную"><img src="assets/WOODERA_01_classic_light.svg" width="123" height="30" alt="WOODERA"></a>
+      <div class="mobile-hero-icons" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M2.6 12.35 20.95 3.5Q22 3.05 21.75 4.4L18.6 20Q18.4 21.25 17.25 20.62L10.95 16.9Q10 16.3 10.85 15.1L15.85 9.55 8.55 14.55 2.85 13.65Q1.5 13.4 2.6 12.35Z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M3.55 17.85A9.45 9.45 0 1 1 7.65 20.15L3.25 21.35Q2.62 21.55 2.83 20.85Z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M3.12 14.85 6.15 13.6Q7.05 13.25 7.75 14L9.1 15.4Q12.7 14.2 15.6 9.2L14.2 7.95Q13.4 7.3 13.82 6.15L15.12 2.95Q15.57 1.86 16.8 2.1L19.6 2.95Q21.22 3.5 20.97 5.2C20.1 12.93 14.3 20.05 5.55 21.35Q3.8 21.6 3.15 20.08L2.08 17.25Q1.55 15.65 3.12 14.85Z"/></svg>
+      </div>
+      <details class="mobile-hero-menu">
+        <summary>Меню
+          <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor" aria-hidden="true">
+            <path d="M0 0h16v1H0z M0 5h16v1H0z M0 10h16v1H0z"/>
+          </svg>
+        </summary>
+        <nav aria-label="Основное меню">
+          <a href="#catalog">Наши работы</a>
+          <a href="#contacts">На заказ</a>
+          <a href="#materials">Материалы</a>
+          <a href="#care">Уход</a>
+          <a href="#contacts">Дизайнерам</a>
+          <a href="#about">О нас</a>
+          <a href="#contacts">Где купить</a>
+        </nav>
+      </details>
+    </div>
+    <p class="mobile-hero-kicker">Авторские изделия из натурального дерева</p>
     <div class="studio-hero__frame">
-      <img class="studio-hero__art" src="assets/hero-woodera.webp" width="1672" height="941" alt="Стол WOODERA из массива с живым краем и выжженным клеймом в светлой гостиной" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 899px)" srcset="assets/hero-mobile-interior.webp" width="1672" height="841">
+        <img class="studio-hero__art" src="assets/hero-woodera.webp" width="1672" height="941" alt="Стол WOODERA из массива с живым краем и выжженным клеймом в светлой гостиной" fetchpriority="high">
+      </picture>
+      <div class="mobile-hero-lettering" aria-hidden="true"></div>
       <nav class="studio-hero__hotspots" aria-label="Основное меню">
         <a href="#catalog" style="--x:23.7%;--w:7.5%">Наши работы</a>
         <a href="#contacts" style="--x:32.1%;--w:5.1%">На заказ</a>
@@ -36,6 +65,13 @@
       <p class="studio-hero__eyebrow">Авторские изделия из натурального дерева</p>
       <h1 id="hero-title">Живые истории<br> в вашем интерьере</h1>
       <p>Уникальные изделия из цельных слэбов и спилов. Натуральные материалы, современный подход и внимание к каждой детали.</p>
+    </div>
+    <div class="mobile-hero-caption">
+      <p>Уникальные изделия, натуральные материалы, современный подход и внимание к каждой детали.</p>
+      <div class="mobile-hero-actions">
+        <a href="#catalog">Наши работы <span aria-hidden="true">→</span></a>
+        <a href="#contacts">На заказ</a>
+      </div>
     </div>
   </header>
 
@@ -109,5 +145,19 @@
     <img src="assets/WOODERA_01_classic_light.svg" alt="WOODERA">
     <p>© 2026 WOODERA. Авторские изделия из натурального дерева.</p>
   </footer>
+  <script>
+    const heroMenu = document.querySelector('.mobile-hero-menu');
+    document.addEventListener('click', event => {
+      if (heroMenu.open && (!heroMenu.contains(event.target) || event.target.closest('a'))) {
+        heroMenu.open = false;
+      }
+    });
+    document.addEventListener('keydown', event => {
+      if (heroMenu.open && event.key === 'Escape') {
+        heroMenu.open = false;
+        heroMenu.querySelector('summary').focus();
+      }
+    });
+  </script>
 </body>
 </html>
