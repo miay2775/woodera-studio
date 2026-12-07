@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://woodera-studio.ru/">
   <link rel="canonical" href="https://woodera-studio.ru/">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/hero-woodera.css">
+  <link rel="stylesheet" href="assets/hero-woodera.css?v=mobile2">
 </head>
 <body>
   <header class="studio-hero" id="top" aria-labelledby="hero-title">
@@ -38,7 +38,7 @@
     <div class="studio-hero__mobile-nav">
       <a href="#top" aria-label="WOODERA, на главную"><img src="assets/WOODERA_01_classic_light.svg" width="154" height="37" alt="WOODERA"></a>
       <details>
-        <summary>Меню</summary>
+        <summary><span>Меню</span><i aria-hidden="true"></i></summary>
         <nav aria-label="Основное меню">
           <a href="#catalog">Наши работы</a>
           <a href="#contacts">На заказ</a>
@@ -58,7 +58,7 @@
     </div>
     <picture class="studio-hero__mobile-photo">
       <source media="(max-width: 899px)" srcset="assets/hero-woodera-mobile.webp">
-      <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="865" height="600" alt="Живой край стола WOODERA и выжженное клеймо на столешнице">
+      <img fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="865" height="600" alt="Живой край стола WOODERA и выжженное клеймо на столешнице">
     </picture>
   </header>
 
@@ -132,5 +132,19 @@
     <img src="assets/WOODERA_01_classic_light.svg" alt="WOODERA">
     <p>© 2026 WOODERA. Авторские изделия из натурального дерева.</p>
   </footer>
+  <script>
+    const mobileMenu = document.querySelector('.studio-hero__mobile-nav details');
+    document.addEventListener('click', event => {
+      if (mobileMenu.open && (!mobileMenu.contains(event.target) || event.target.closest('a'))) {
+        mobileMenu.open = false;
+      }
+    });
+    mobileMenu.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        mobileMenu.open = false;
+        mobileMenu.querySelector('summary').focus();
+      }
+    });
+  </script>
 </body>
 </html>
