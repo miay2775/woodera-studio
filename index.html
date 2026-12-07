@@ -12,15 +12,12 @@
   <meta property="og:url" content="https://woodera-studio.ru/">
   <link rel="canonical" href="https://woodera-studio.ru/">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/hero-woodera.css?v=mobile2">
+  <link rel="stylesheet" href="assets/hero-woodera.css?v=scaled3">
 </head>
 <body>
   <header class="studio-hero" id="top" aria-labelledby="hero-title">
-    <div class="studio-hero__desktop">
-      <picture>
-        <source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
-        <img class="studio-hero__art" src="assets/hero-woodera.webp" width="1672" height="941" alt="Стол WOODERA из массива с живым краем и выжженным клеймом в светлой гостиной" fetchpriority="high">
-      </picture>
+    <div class="studio-hero__frame">
+      <img class="studio-hero__art" src="assets/hero-woodera.webp" width="1672" height="941" alt="Стол WOODERA из массива с живым краем и выжженным клеймом в светлой гостиной" fetchpriority="high">
       <nav class="studio-hero__hotspots" aria-label="Основное меню">
         <a href="#catalog" style="--x:23.7%;--w:7.5%">Наши работы</a>
         <a href="#contacts" style="--x:32.1%;--w:5.1%">На заказ</a>
@@ -35,31 +32,11 @@
         <a href="#contacts" class="studio-hero__order">На заказ</a>
       </div>
     </div>
-    <div class="studio-hero__mobile-nav">
-      <a href="#top" aria-label="WOODERA, на главную"><img src="assets/WOODERA_01_classic_light.svg" width="154" height="37" alt="WOODERA"></a>
-      <details>
-        <summary><span>Меню</span><i aria-hidden="true"></i></summary>
-        <nav aria-label="Основное меню">
-          <a href="#catalog">Наши работы</a>
-          <a href="#contacts">На заказ</a>
-          <a href="#materials">Материалы</a>
-          <a href="#care">Уход</a>
-          <a href="#contacts">Дизайнерам</a>
-          <a href="#about">О нас</a>
-          <a href="#contacts">Где купить</a>
-        </nav>
-      </details>
-    </div>
     <div class="studio-hero__copy">
       <p class="studio-hero__eyebrow">Авторские изделия из натурального дерева</p>
       <h1 id="hero-title">Живые истории<br> в вашем интерьере</h1>
       <p>Уникальные изделия из цельных слэбов и спилов. Натуральные материалы, современный подход и внимание к каждой детали.</p>
-      <div class="studio-hero__mobile-buttons"><a href="#catalog">Наши работы →</a><a href="#contacts">На заказ</a></div>
     </div>
-    <picture class="studio-hero__mobile-photo">
-      <source media="(max-width: 899px)" srcset="assets/hero-woodera-mobile.webp">
-      <img fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="865" height="600" alt="Живой край стола WOODERA и выжженное клеймо на столешнице">
-    </picture>
   </header>
 
   <main>
@@ -132,19 +109,5 @@
     <img src="assets/WOODERA_01_classic_light.svg" alt="WOODERA">
     <p>© 2026 WOODERA. Авторские изделия из натурального дерева.</p>
   </footer>
-  <script>
-    const mobileMenu = document.querySelector('.studio-hero__mobile-nav details');
-    document.addEventListener('click', event => {
-      if (mobileMenu.open && (!mobileMenu.contains(event.target) || event.target.closest('a'))) {
-        mobileMenu.open = false;
-      }
-    });
-    mobileMenu.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        mobileMenu.open = false;
-        mobileMenu.querySelector('summary').focus();
-      }
-    });
-  </script>
 </body>
 </html>
