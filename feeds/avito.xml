@@ -94,7 +94,7 @@
     <FurnitureShape>Нестандартный</FurnitureShape>
     <FoldingMechanism>Нет</FoldingMechanism>
     <Width>60</Width>
-    <Height>44.5</Height>
+    <Height>45</Height>
     <Length>70</Length>
     <TabletopMaterial>Дерево</TabletopMaterial>
     <BaseMaterial>Металл</BaseMaterial>
@@ -143,7 +143,7 @@
     <FurnitureShape>Круглый</FurnitureShape>
     <FoldingMechanism>Нет</FoldingMechanism>
     <Width>51</Width>
-    <Height>43.5</Height>
+    <Height>44</Height>
     <Length>51</Length>
     <TabletopMaterial>Дерево</TabletopMaterial>
     <BaseMaterial>Металл</BaseMaterial>
@@ -291,7 +291,7 @@
     <FurnitureShape>Круглый</FurnitureShape>
     <FoldingMechanism>Нет</FoldingMechanism>
     <Width>51</Width>
-    <Height>43.5</Height>
+    <Height>44</Height>
     <Length>51</Length>
     <TabletopMaterial>Дерево</TabletopMaterial>
     <BaseMaterial>Металл</BaseMaterial>
