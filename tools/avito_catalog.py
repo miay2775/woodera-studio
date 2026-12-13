@@ -30,7 +30,13 @@ COLUMNS = {
     "WidthForDelivery": "Ширина (Для Доставки)", "HeightForDelivery": "Высота (Для Доставки)",
 }
 
+def check_support(ad):
+    if ad.findtext("BaseMaterial") not in {"Металл", "Дерево"}:
+        raise ValueError(f"Verify declaration coverage for base material of {ad.findtext('Id')}")
+
+
 def enrich_table(ad, registration):
+    check_support(ad)
     if ad.findtext("TabletopMaterial") != "Дерево":
         raise ValueError(f"Check the table material for {ad.findtext('Id')}")
     purpose = ad.findtext("TableType")
@@ -63,6 +69,8 @@ def build(covered_table_ids):
             raise ValueError(f"Missing or duplicate Id: {sku}")
         ids.add(sku)
         category = ad.findtext("GoodsSubType")
+        if category == "Столы" and ad.findtext("Declaration") == SERIES_DECLARATION:
+            check_support(ad)
         sheet = {"Столы": table, "Полки": shelf}[category]
         headers = {c.value: c.column for c in sheet[2] if c.value}
         row = sheet.max_row + 1
