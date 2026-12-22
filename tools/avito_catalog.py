@@ -40,7 +40,7 @@ def enrich_table(ad, registration):
     if ad.findtext("TabletopMaterial") != "Дерево":
         raise ValueError(f"Check the table material for {ad.findtext('Id')}")
     purpose = ad.findtext("TableType")
-    okpd = {"Журнальный": "31.09.12.132", "Обеденный": "31.09.12.131", "Кухонный": "31.09.12.131"}[purpose]
+    okpd = {"Журнальный": "31.09.12.132", "Обеденный": "31.09.12.131", "Кухонный": "31.02.10.110"}[purpose]
     for key, value in {"TNVED": "9403601009", "OKPD2": okpd, "Declaration": registration}.items():
         existing = ad.find(key)
         if existing is None:
