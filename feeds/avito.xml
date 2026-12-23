@@ -60,7 +60,7 @@
     <Id>WOODERA-POPLAR-DINING-90</Id>
     <AdStatus>Free</AdStatus>
     <Title>Обеденный стол из массива тополя 90х85 см</Title>
-    <Description>Компактный кухонный стол из цельного спила капового горного тополя. Размер 90 × 85 см по крайним точкам, высота 77 см. За ним удобно завтракать вдвоём. С узкими стульями можно разместиться вчетвером.
+    <Description>Компактный обеденный стол из цельного спила капового горного тополя для столовой, гостиной или кухни. Размер 90 × 85 см по крайним точкам, высота 77 см. За ним удобно завтракать вдвоём. С узкими стульями можно разместиться вчетвером.
 
 От центра спила к живому краю расходятся волны и мелкие завитки. Чтобы крошки не попадали в природные углубления, мы заполнили их эпоксидной смолой и отшлифовали рабочую поверхность. По краю сохранили рельеф дерева.
 
@@ -94,7 +94,7 @@
     <ColorName>Каповый тополь</ColorName>
     <CountryExpedition>Россия</CountryExpedition>
     <GoodsSubType>Столы</GoodsSubType>
-    <TableType>Кухонный</TableType>
+    <TableType>Другой</TableType>
     <FurnitureShape>Нестандартный</FurnitureShape>
     <FoldingMechanism>Нет</FoldingMechanism>
     <Width>85</Width>
@@ -103,7 +103,7 @@
     <TabletopMaterial>Дерево</TabletopMaterial>
     <BaseMaterial>Пластик</BaseMaterial>
     <TNVED>9403601009</TNVED>
-    <OKPD2>31.02.10.110</OKPD2>
+    <OKPD2>31.09.12.131</OKPD2>
     <WeightForDelivery>16</WeightForDelivery>
     <LengthForDelivery>95</LengthForDelivery>
     <WidthForDelivery>90</WidthForDelivery>
